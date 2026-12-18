@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "Rift Delvers RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rd_rift_codex": {
+      "textures": "textures/items/rift_codex"
+    }
+  }
+}

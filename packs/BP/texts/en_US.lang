@@ -1,0 +1,9 @@
+tile.rd:rift_anchor.name=Rift Anchor
+tile.rd:relic_pedestal.name=Relic Pedestal
+tile.rd:extraction_shrine.name=Extraction Shrine
+tile.rd:void_crystal.name=Void Crystal
+item.rd:rift_codex.name=Rift Codex
+entity.rd:rift_stalker.name=Rift Stalker
+entity.rd:rift_sentinel.name=Rift Sentinel
+entity.rd:void_warden.name=Void Warden
+entity.rd:void_crystal.name=Void Crystal

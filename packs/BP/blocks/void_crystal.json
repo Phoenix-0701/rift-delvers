@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "rd:void_crystal",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.2
+      },
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:light_emission": 13,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rd_void_crystal",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:display_name": "tile.rd:void_crystal.name"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "rd:relic_pedestal",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "rd:relic_pedestal": {},
+      "minecraft:destructible_by_mining": false,
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:light_emission": 12,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rd_relic_pedestal",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:display_name": "tile.rd:relic_pedestal.name"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "rd:extraction_shrine",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "rd:extraction_shrine": {},
+      "minecraft:destructible_by_mining": false,
+      "minecraft:destructible_by_explosion": false,
+      "minecraft:light_emission": 14,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "rd_extraction_shrine",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:display_name": "tile.rd:extraction_shrine.name"
+    }
+  }
+}

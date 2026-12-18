@@ -1,0 +1,22 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.rd.void_crystal.spin": {
+      "loop": true,
+      "bones": {
+        "core": {
+          "position": [0, "math.sin(query.anim_time * 130) * 2.0", 0],
+          "rotation": [0, "query.anim_time * 60", 0]
+        },
+        "ring_outer": {
+          "position": [0, "math.sin(query.anim_time * 130) * 2.0", 0],
+          "rotation": [15, "-query.anim_time * 110", 15]
+        },
+        "ring_inner": {
+          "position": [0, "math.sin(query.anim_time * 130) * 2.0", 0],
+          "rotation": [-18, "query.anim_time * 140", -12]
+        }
+      }
+    }
+  }
+}

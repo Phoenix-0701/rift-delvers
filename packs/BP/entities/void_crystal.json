@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "rd:void_crystal",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["rift_crystal", "monster"]
+      },
+      "minecraft:persistent": {},
+      "minecraft:health": {
+        "value": 25,
+        "max": 25
+      },
+      "minecraft:collision_box": {
+        "width": 0.85,
+        "height": 1.6
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": true
+      }
+    }
+  }
+}

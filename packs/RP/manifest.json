@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Rift Delvers RP",
+    "description": "Textures, models, and animations for Rift Delvers Add-On (v1.0.0)",
+    "uuid": "121ddfb8-42c4-4fd5-bac4-cdd0ab0f80af",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 120]
+  },
+  "modules": [
+    {
+      "description": "Rift Delvers Resources",
+      "type": "resources",
+      "uuid": "bfefc86b-2438-4edb-be53-64f534d4d473",
+      "version": [1, 0, 0]
+    }
+  ]
+}

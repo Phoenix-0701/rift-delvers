@@ -1,0 +1,27 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rd:rift_sentinel",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/rift_sentinel"
+      },
+      "geometry": {
+        "default": "geometry.rd.rift_sentinel"
+      },
+      "animations": {
+        "idle": "animation.rd.rift_sentinel.idle",
+        "walk": "animation.rd.rift_sentinel.walk",
+        "attack": "animation.rd.rift_sentinel.attack",
+        "controller": "controller.animation.rd.rift_sentinel"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.rd.default"]
+    }
+  }
+}

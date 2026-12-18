@@ -1,0 +1,133 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "rd:void_warden",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "rd:boss_phase": {
+          "type": "int",
+          "range": [1, 2],
+          "default": 1,
+          "client_sync": true
+        },
+        "rd:boss_state": {
+          "type": "enum",
+          "values": ["idle", "slam", "nova", "charge", "staggered"],
+          "default": "idle",
+          "client_sync": true
+        },
+        "rd:shielded": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "rd:hp_party_1": {
+        "minecraft:health": { "value": 180, "max": 180 }
+      },
+      "rd:hp_party_2": {
+        "minecraft:health": { "value": 250, "max": 250 }
+      },
+      "rd:hp_party_3": {
+        "minecraft:health": { "value": 320, "max": 320 }
+      },
+      "rd:hp_party_4": {
+        "minecraft:health": { "value": 390, "max": 390 }
+      },
+      "rd:phase2_stats": {
+        "minecraft:movement": { "value": 0.27 },
+        "minecraft:attack": { "damage": 8 }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["monster", "boss", "rift_mob"]
+      },
+      "minecraft:persistent": {},
+      "minecraft:boss": {
+        "should_darken_sky": false,
+        "hud_range": 48,
+        "name": "Void Warden"
+      },
+      "minecraft:health": {
+        "value": 180,
+        "max": 180
+      },
+      "minecraft:movement": {
+        "value": 0.23
+      },
+      "minecraft:attack": {
+        "damage": 6
+      },
+      "minecraft:collision_box": {
+        "width": 1.3,
+        "height": 3.1
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.95
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:follow_range": {
+        "value": 40
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_damage_blocks": false
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 2,
+        "speed_multiplier": 1.05,
+        "track_target": true
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "must_see": false,
+        "reselect_targets": true,
+        "within_radius": 40.0,
+        "entity_types": [
+          {
+            "filters": {
+              "test": "is_family",
+              "subject": "other",
+              "value": "player"
+            },
+            "max_dist": 40
+          }
+        ]
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 5,
+        "look_distance": 24
+      }
+    },
+    "events": {
+      "rd:scale_party_1": {
+        "add": { "component_groups": ["rd:hp_party_1"] }
+      },
+      "rd:scale_party_2": {
+        "add": { "component_groups": ["rd:hp_party_2"] }
+      },
+      "rd:scale_party_3": {
+        "add": { "component_groups": ["rd:hp_party_3"] }
+      },
+      "rd:scale_party_4": {
+        "add": { "component_groups": ["rd:hp_party_4"] }
+      },
+      "rd:enter_phase2": {
+        "add": { "component_groups": ["rd:phase2_stats"] }
+      }
+    }
+  }
+}

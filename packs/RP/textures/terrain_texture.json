@@ -1,0 +1,20 @@
+{
+  "resource_pack_name": "Rift Delvers RP",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "rd_rift_anchor": {
+      "textures": "textures/blocks/rift_anchor"
+    },
+    "rd_relic_pedestal": {
+      "textures": "textures/blocks/relic_pedestal"
+    },
+    "rd_extraction_shrine": {
+      "textures": "textures/blocks/extraction_shrine"
+    },
+    "rd_void_crystal": {
+      "textures": "textures/blocks/void_crystal"
+    }
+  }
+}

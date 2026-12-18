@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rd:void_warden",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "phase1": "textures/entity/void_warden",
+        "phase2": "textures/entity/void_warden_enraged"
+      },
+      "geometry": {
+        "default": "geometry.rd.void_warden"
+      },
+      "animations": {
+        "idle": "animation.rd.void_warden.idle",
+        "walk": "animation.rd.void_warden.walk",
+        "slam": "animation.rd.void_warden.slam",
+        "nova": "animation.rd.void_warden.nova",
+        "charge": "animation.rd.void_warden.charge",
+        "staggered": "animation.rd.void_warden.staggered",
+        "controller": "controller.animation.rd.void_warden"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.rd.void_warden"]
+    }
+  }
+}

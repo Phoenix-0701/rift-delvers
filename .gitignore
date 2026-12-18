@@ -1,0 +1,5 @@
+node_modules/
+dist/
+packs/BP/scripts/*.js
+packs/BP/scripts/*.js.map
+.DS_Store

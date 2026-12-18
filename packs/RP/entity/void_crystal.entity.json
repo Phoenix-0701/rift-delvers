@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rd:void_crystal",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/void_crystal"
+      },
+      "geometry": {
+        "default": "geometry.rd.void_crystal"
+      },
+      "animations": {
+        "spin": "animation.rd.void_crystal.spin"
+      },
+      "scripts": {
+        "animate": ["spin"]
+      },
+      "render_controllers": ["controller.render.rd.default"]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Rift Delvers BP",
+    "description": "Co-op Roguelite Dungeon & Extraction Add-On (v1.0.0 Release)",
+    "uuid": "faf21146-c646-4517-926c-9cd909557970",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 120]
+  },
+  "modules": [
+    {
+      "description": "Rift Delvers Data",
+      "type": "data",
+      "uuid": "99f8cd7b-63f4-4972-8d9e-374e262f6418",
+      "version": [1, 0, 0]
+    },
+    {
+      "description": "Rift Delvers Scripting",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "9fe06b63-6684-4e40-bf93-435ae425f51a",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    },
+    {
+      "uuid": "121ddfb8-42c4-4fd5-bac4-cdd0ab0f80af",
+      "version": [1, 0, 0]
+    }
+  ]
+}

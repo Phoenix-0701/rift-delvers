@@ -1,0 +1,25 @@
+{
+  "name": "rift-delvers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "deploy": "node scripts/build.mjs --deploy",
+    "package": "node scripts/build.mjs --package",
+    "watch": "node scripts/build.mjs --watch --deploy",
+    "gen:assets": "node scripts/generate-assets.mjs",
+    "qa": "node scripts/qa-verify.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "jszip": "^3.10.1",
+    "typescript": "^5.8.0"
+  },
+  "dependencies": {
+    "@minecraft/server": "latest",
+    "@minecraft/server-ui": "latest"
+  }
+}

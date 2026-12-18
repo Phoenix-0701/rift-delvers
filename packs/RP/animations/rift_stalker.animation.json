@@ -1,0 +1,65 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.rd.rift_stalker.idle": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": ["math.sin(query.anim_time * 140) * 2.5", 0, 0]
+        },
+        "left_arm": {
+          "rotation": ["math.sin(query.anim_time * 140) * 5", 0, -5]
+        },
+        "right_arm": {
+          "rotation": ["-math.sin(query.anim_time * 140) * 5", 0, 5]
+        }
+      }
+    },
+    "animation.rd.rift_stalker.walk": {
+      "loop": true,
+      "bones": {
+        "left_leg": {
+          "rotation": ["math.cos(query.modified_distance_moved * 38.17) * 45 * query.modified_move_speed", 0, 0]
+        },
+        "right_leg": {
+          "rotation": ["-math.cos(query.modified_distance_moved * 38.17) * 45 * query.modified_move_speed", 0, 0]
+        },
+        "left_arm": {
+          "rotation": ["-math.cos(query.modified_distance_moved * 38.17) * 35 * query.modified_move_speed", 0, 0]
+        },
+        "right_arm": {
+          "rotation": ["math.cos(query.modified_distance_moved * 38.17) * 35 * query.modified_move_speed", 0, 0]
+        }
+      }
+    },
+    "animation.rd.rift_stalker.attack": {
+      "animation_length": 0.45,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.15": [-15, 0, 0],
+            "0.3": [24, 0, 0],
+            "0.45": [0, 0, 0]
+          }
+        },
+        "left_arm": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.15": [-85, 0, -10],
+            "0.3": [25, 0, 0],
+            "0.45": [0, 0, 0]
+          }
+        },
+        "right_arm": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.15": [-85, 0, 10],
+            "0.3": [25, 0, 0],
+            "0.45": [0, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

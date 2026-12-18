@@ -1,0 +1,27 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rd:rift_stalker",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/rift_stalker"
+      },
+      "geometry": {
+        "default": "geometry.rd.rift_stalker"
+      },
+      "animations": {
+        "idle": "animation.rd.rift_stalker.idle",
+        "walk": "animation.rd.rift_stalker.walk",
+        "attack": "animation.rd.rift_stalker.attack",
+        "controller": "controller.animation.rd.rift_stalker"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.rd.default"]
+    }
+  }
+}
